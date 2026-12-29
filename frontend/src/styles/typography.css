@@ -1,0 +1,150 @@
+html,
+body {
+  font-family: var(--sokolink-font-family);
+}
+
+body,
+button,
+input,
+select,
+textarea,
+.btn,
+.form-control,
+.form-select,
+.table,
+.dropdown-menu,
+.modal,
+.tooltip,
+.toast,
+.navbar,
+.pagination,
+.accordion,
+.offcanvas {
+  font-family: var(--sokolink-font-family);
+}
+
+body {
+  color: var(--sl-text);
+  font-size: var(--sl-font-size-body);
+  font-weight: var(--sl-font-weight-regular);
+  line-height: var(--sl-line-height-body);
+  font-variant-numeric: lining-nums;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--sl-text);
+  font-weight: var(--sl-font-weight-bold);
+  letter-spacing: var(--sl-letter-spacing-tight);
+  line-height: var(--sl-line-height-heading);
+}
+
+h1,
+.page-title {
+  font-size: var(--sl-font-size-h1);
+}
+
+h2,
+.section-heading {
+  font-size: var(--sl-font-size-h2);
+}
+
+h3 {
+  font-size: var(--sl-font-size-h3);
+}
+
+h4 {
+  font-size: var(--sl-font-size-h4);
+}
+
+h5 {
+  font-size: var(--sl-font-size-h5);
+}
+
+h6 {
+  font-size: var(--sl-font-size-h6);
+}
+
+.display-heading {
+  font-size: clamp(2.25rem, 3.2vw, var(--sl-font-size-display));
+  font-weight: var(--sl-font-weight-bold);
+  letter-spacing: -0.035em;
+  line-height: var(--sl-line-height-tight);
+}
+
+p,
+li {
+  line-height: var(--sl-line-height-body);
+}
+
+.lead {
+  font-size: 1.125rem;
+  line-height: 1.5;
+}
+
+.small,
+small,
+.text-small {
+  font-size: var(--sl-font-size-small);
+}
+
+.text-caption,
+figcaption {
+  font-size: var(--sl-font-size-caption);
+  line-height: 1.4;
+}
+
+.brand-tagline {
+  color: var(--sl-primary-text);
+  font-size: var(--sl-font-size-h4);
+  font-weight: var(--sl-font-weight-semibold);
+  letter-spacing: var(--sl-letter-spacing-normal);
+}
+
+.tabular-nums,
+.financial-value,
+.price-value {
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+.text-muted,
+.text-secondary {
+  color: var(--sl-text-muted) !important;
+}
+
+.text-primary,
+.text-success,
+.link-success {
+  color: var(--sl-primary-text) !important;
+}
+
+.text-danger,
+.link-danger {
+  color: var(--sl-danger-action) !important;
+}
+
+.text-warning {
+  color: var(--sl-warning) !important;
+}
+
+.text-info {
+  color: var(--sl-info) !important;
+}
+
+a {
+  text-underline-offset: 0.15em;
+}
+
+@media (max-width: 575.98px) {
+  .display-heading {
+    font-size: 2.25rem;
+  }
+
+  .lead {
+    font-size: 1rem;
+  }
+}

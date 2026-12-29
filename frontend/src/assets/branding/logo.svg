@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 232 48" fill="none">
+  <rect width="48" height="48" rx="14" fill="#16A34A"/>
+  <path d="M13.5 20.5h21l-2 17h-17l-2-17Z" stroke="#FFFFFF" stroke-linejoin="round" stroke-width="2.5"/>
+  <path d="M18 20.5v-3a6 6 0 0 1 12 0v3" stroke="#FFFFFF" stroke-linecap="round" stroke-width="2.5"/>
+  <path d="M18.5 29h4.75l3.5 3h3" stroke="#F59E0B" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/>
+  <circle cx="18.5" cy="29" r="1.75" fill="#FFFFFF"/>
+  <circle cx="30" cy="32" r="1.75" fill="#FFFFFF"/>
+  <text x="62" y="34" fill="#0F172A" font-family="Alan Sans Variable, Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="-1.2">SokoLink</text>
+</svg>

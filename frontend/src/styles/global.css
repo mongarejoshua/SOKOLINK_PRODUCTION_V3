@@ -1,0 +1,39 @@
+html,
+body {
+  min-width: 20rem;
+  min-height: 100%;
+}
+
+html {
+  scroll-padding-top: var(--sl-navbar-height);
+}
+
+body {
+  margin: 0;
+  background-color: var(--sl-background);
+  overflow-x: clip;
+}
+
+#root {
+  display: flex;
+  min-height: 100vh;
+  min-height: 100dvh;
+  flex-direction: column;
+}
+
+#main-content {
+  flex: 1;
+}
+
+.app-shell {
+  display: flex;
+  min-height: 100vh;
+  min-height: 100dvh;
+  flex-direction: column;
+}
+
+img,
+svg,
+video {
+  max-width: 100%;
+}

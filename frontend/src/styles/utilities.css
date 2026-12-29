@@ -1,0 +1,26 @@
+.skip-link {
+  position: absolute;
+  z-index: var(--sl-z-skip-link);
+  top: var(--sl-space-2);
+  left: var(--sl-space-2);
+  padding: var(--sl-space-2) var(--sl-space-3);
+  transform: translateY(-150%);
+  border: var(--sl-border-width) solid var(--sl-control-border);
+  border-radius: var(--sl-radius-sm);
+  background: var(--sl-surface);
+  color: var(--sl-primary-text);
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
