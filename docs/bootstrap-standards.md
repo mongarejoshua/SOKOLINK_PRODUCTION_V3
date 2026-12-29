@@ -17,8 +17,9 @@ components. `@popperjs/core` 2.11.8 is pinned for positioning support.
 
 Use official Bootstrap markup for navigation, forms, cards, buttons, alerts,
 badges, breadcrumbs, tables, modals, offcanvas, pagination and feedback.
-React state controls custom offcanvas behavior rather than duplicating
-Bootstrap plugin state.
+Use Bootstrap's responsive offcanvas markup and data API for backdrop,
+keyboard, focus and dismissal behavior. Do not duplicate the plugin state in
+React or implement a custom offcanvas.
 
 ## Theme
 

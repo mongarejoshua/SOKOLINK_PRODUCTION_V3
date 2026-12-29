@@ -45,11 +45,6 @@ export function PortalNavigation() {
         )
       : undefined) ??
     appConfig.portals.find((portal) => portal.id === 'customer')!;
-  const isAuthenticationRoute =
-    pathname.endsWith('/login') ||
-    pathname.endsWith('/register') ||
-    pathname.startsWith('/auth/') ||
-    pathname.endsWith('/application-status');
   const signInPath = `${activePortal.path}/login`;
   const registerPath = `${activePortal.path}/register`;
 
